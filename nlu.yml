@@ -1,0 +1,17 @@
+version: "3.1"
+nlu:
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey
+
+- intent: order_tracking
+  examples: |
+    - where is my order
+    - track my order
+
+- intent: refund_request
+  examples: |
+    - I want a refund
+    - refund please

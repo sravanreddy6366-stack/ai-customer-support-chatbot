@@ -1,0 +1,15 @@
+version: "3.1"
+intents:
+- greet
+- order_tracking
+- refund_request
+
+responses:
+  utter_greet:
+  - text: "Hello! How can I help you?"
+
+  utter_order_tracking:
+  - text: "Please provide your order ID."
+
+  utter_refund_request:
+  - text: "I will help you with the refund."
